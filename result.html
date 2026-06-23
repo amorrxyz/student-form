@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submitted Information</title>
+</head>
+<body>
+
+    <h2>Submitted Information</h2>
+
+    <p><strong>Full Name:</strong> <span id="fullname"></span></p>
+    <p><strong>Student ID Number:</strong> <span id="studentid"></span></p>
+    <p><strong>Year Level:</strong> <span id="yearlevel"></span></p>
+    <p><strong>Gender:</strong> <span id="gender"></span></p>
+    <p><strong>Address:</strong> <span id="address"></span></p>
+    <p><strong>Contact Number:</strong> <span id="contact"></span></p>
+    <p><strong>Birthdate:</strong> <span id="birthdate"></span></p>
+    <p><strong>Favorite Subject:</strong> <span id="subject"></span></p>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+        document.getElementById("fullname").textContent = params.get("fullname");
+        document.getElementById("studentid").textContent = params.get("studentid");
+        document.getElementById("yearlevel").textContent = params.get("yearlevel");
+        document.getElementById("gender").textContent = params.get("gender");
+        document.getElementById("address").textContent = params.get("address");
+        document.getElementById("contact").textContent = params.get("contact");
+        document.getElementById("birthdate").textContent = params.get("birthdate");
+        document.getElementById("subject").textContent = params.get("subject");
+    </script>
+
+</body>
+</html>
